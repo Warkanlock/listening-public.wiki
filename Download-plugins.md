@@ -16,6 +16,12 @@ Listening can import and play your own music files on its own. To find a missing
 
 If you already have a working downloader, save its current selection before changing it. For a trial, test a recording in an isolated room first. The CLI lists extension commands under `listening extensions --help`.
 
+## How plugins handle Try MP3
+
+**Try MP3** sends an MP3-only request to the search plugin selected in **Settings → Extensions**. The selected download plugin retrieves a matching candidate. MP3 availability depends on those plugins and their sources. [Try MP3 instructions](Downloads-and-verification#try-mp3-after-a-lossless-search)
+
+For plugin authors, this retry passes `formats: [".mp3"]` and `preferred_format: "mp3"` to `search(recording)`. Filter candidates by the allowed formats. If your source has no match, return an empty candidate list. Listening verifies the retrieved audio before adding it to the library. [Worker protocol](https://github.com/Warkanlock/listening-public/blob/main/examples/engines/README.md)
+
 ## Build your own plugin
 
 A worker reads one versioned JSON request and writes one JSON reply. A search plugin returns ranked candidates with a source name and opaque ID. A download plugin accepts a compatible candidate and writes a file to temporary storage. Listening verifies the recording and writes it to the library. The signed catalog declares the plugin’s capabilities, settings, supported versions, architecture, and image digest. [Worker protocol](https://github.com/Warkanlock/listening-public/blob/main/examples/engines/README.md) · [Example implementations and packaging](https://github.com/Warkanlock/listening-plugins-public#build-a-plugin)

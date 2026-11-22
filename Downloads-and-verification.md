@@ -25,6 +25,15 @@ Requests are for individual songs: a missing track you pick in the library, or a
 
 A failed search offers Retry search with an editable search phrase. The retry broadens the search on purpose instead of repeating the strict one. A missing-song search also tries simpler queries when the exact artist and title returns nothing, and Find copies shown in the library retries up to 50 visible songs at once.
 
+## Try MP3 after a lossless search
+
+When a song’s lossless request shows **No copy found**, choose **Try MP3** to search for an MP3 copy.
+
+- On **Mac or web**, open **Requests → Recent requests** and choose **Try MP3** on the song’s row.
+- On **Android**, tap the missing song in the room’s **Library**, then choose **Try MP3** in **Song information**.
+
+The retry applies only to that song’s request. New song requests still default to **Any lossless (prefer FLAC)**. If the configured plugins find no suitable MP3, the request shows **No copy found** again. [Download plugins](Download-plugins#how-plugins-handle-try-mp3)
+
 ## Reading download activity
 
 The Downloads tab in Settings shows whether the bulk and request processes are running and their latest output. The activity view parses the worker logs into per-song events (searching, downloading, succeeded, failed), so you can see what happened to a specific track without reading raw logs.
