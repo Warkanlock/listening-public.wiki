@@ -25,6 +25,12 @@ Requests are for individual songs: a missing track you pick in the library, or a
 
 A failed search offers Retry search with an editable search phrase. The retry broadens the search on purpose instead of repeating the strict one. A missing-song search also tries simpler queries when the exact artist and title returns nothing, and Find copies shown in the library retries up to 50 visible songs at once.
 
+## Choose MP3 for a song
+
+With a 1.5.8 room, you can select **MP3 only** in **Choose format** before the first search. Choose **Confirm and search** on Mac or web, or **Search** on Android. The choice applies to that request. New song requests start with **Any lossless (prefer FLAC)** selected.
+
+The arrow next to **Extensions** returns you to the format picker with your selection intact.
+
 ## Try MP3 after a lossless search
 
 When a song’s lossless request shows **No copy found**, choose **Try MP3** to search for an MP3 copy.
