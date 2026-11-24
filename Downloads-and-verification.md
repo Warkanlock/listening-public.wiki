@@ -29,6 +29,8 @@ A failed search offers Retry search with an editable search phrase. The retry br
 
 With a 1.5.8 room, you can select **MP3 only** in **Choose format** before the first search. Choose **Confirm and search** on Mac or web, or **Search** on Android. The choice applies to that request. New song requests start with **Any lossless (prefer FLAC)** selected.
 
+With a 1.5.9 room, choose **MP3 or AAC (prefer MP3)** to accept AAC in an M4A file when a suitable MP3 is unavailable. If an MP3-only search found no copy, use **Change format** in **Requests** to choose the broader search.
+
 The arrow next to **Extensions** returns you to the format picker with your selection intact.
 
 ## Try MP3 after a lossless search
