@@ -15,7 +15,7 @@ It is vendor-agnostic. The library lives in open formats, in folders on your own
 - [Spotify adapter](Spotify-adapter): the optional read-only mirror, and its limits.
 - [Deep Dive and Song DNA](Deep-Dive-and-Song-DNA): where recommendations come from, and what they are not.
 - [Sharing back to Soulseek](Sharing-back-to-Soulseek): the optional Nicotine+ setup, and why it needs its own account.
-- [Storage, settings, and moving](Storage-settings-and-moving): where files live, what each Settings tab does, moving to a new computer.
+- [Storage, settings, and moving](Storage,-settings,-and-moving): where files live, what each Settings tab does, moving to a new computer.
 - [What leaves this computer](What-leaves-this-computer): destinations used by room features and plugins.
 - [Troubleshooting](Troubleshooting): the failure cases the README and the app itself document.
 

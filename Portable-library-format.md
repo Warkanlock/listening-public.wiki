@@ -4,7 +4,7 @@ The how-to companion to [SPEC.md](https://github.com/Warkanlock/listening-public
 
 ## The principle
 
-Listening Room is vendor-agnostic. Anything that can describe songs with the fields below can feed it, and everything in it can leave again in open formats. A source reduces to one track shape: title and artist (required), plus album, duration, identifier, ISRC, artwork, and location (all optional). A source is accepted when at least one track has both a title and an artist. Tracks missing one of the two keep their place and are flagged as metadata issues, never dropped silently.
+Listening is vendor-agnostic. Anything that can describe songs with the fields below can feed it, and everything in it can leave again in open formats. A source reduces to one track shape: title and artist (required), plus album, duration, identifier, ISRC, artwork, and location (all optional). A source is accepted when at least one track has both a title and an artist. Tracks missing one of the two keep their place and are flagged as metadata issues, never dropped silently.
 
 Getting audio is the one place the system is not symmetric today, and that
 is worth stating plainly. Lists and exports are vendor-agnostic, as above.
@@ -38,7 +38,7 @@ XSPF version 1, standard namespace, at least one track with title and creator. D
 
 ## Bringing information in
 
-1. Import files in the app (Sources): CSV, M3U/M3U8, XSPF, or an export ZIP from another Listening Room.
+1. Import files in the app (Sources): CSV, M3U/M3U8, XSPF, or an export ZIP from another Listening installation.
 2. Drop files into the lists folder, or any watched folder.
 3. Link a playlist file that changes over time; each edit updates the same library copy.
 4. Connect the optional Spotify adapter, which mirrors playlists into a CSV that the watcher converts.

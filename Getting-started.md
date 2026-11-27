@@ -2,7 +2,7 @@
 
 ## What you need
 
-- Python 3.10 or newer. Listening Room uses the standard library only; there is nothing to pip install.
+- Python 3.10 or newer. Listening uses the standard library only; there is nothing to pip install.
 - `tmux`. The download, request, and sharing workers run in named tmux sessions that the app starts, stops, and inspects.
 - FFmpeg, for `ffprobe`. Every downloaded file is probed before it can be played.
 - The Sockseek executable, the Soulseek search and download CLI. It is a separate project and is not bundled.
@@ -24,4 +24,4 @@
 
 ## Installing it as an app
 
-Listening Room is a PWA. On the server computer, open the localhost page in Chrome or Edge and choose Install app from the browser menu. The app shell installs and is cached by a service worker. Audio and library requests still need the local server running. Installing on other devices generally requires an HTTPS origin; an ordinary LAN http link still works in a browser tab.
+Listening is a PWA. On the server computer, open the localhost page in Chrome or Edge and choose Install app from the browser menu. The app shell installs and is cached by a service worker. Audio and library requests still need the local server running. Installing on other devices generally requires an HTTPS origin; an ordinary LAN http link still works in a browser tab.

@@ -2,7 +2,7 @@
 
 ## The operating boundary
 
-Listening Room is built for a trusted local network: your home, your devices, people you would hand the Wi-Fi password to. Inside that boundary it still separates two kinds of access:
+Listening is built for a trusted local network: your home, your devices, people you would hand the Wi-Fi password to. Inside that boundary it still separates two kinds of access:
 
 - The host computer can change settings, import and export, control worker processes, and open files. Those endpoints check that the request is local and refuse anything else.
 - Paired devices can browse, search, request songs, and control playback. Pairing exchanges a token in a link for an HttpOnly cookie. The token stays valid while it is in the host config, so the paired link itself is a credential; share it the way you would share a key.

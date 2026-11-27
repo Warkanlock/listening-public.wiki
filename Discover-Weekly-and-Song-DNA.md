@@ -10,6 +10,6 @@ The build runs once a week and makes one ListenBrainz request per build. If the 
 
 ## Song DNA
 
-Song DNA shows documented relationships for a recording: samples, remixes, and mash-ups, taken from MusicBrainz relationship data. Each entry links out to MusicBrainz and to a WhoSampled search. Listening Room reads MusicBrainz only; it does not scrape WhoSampled.
+Song DNA shows documented relationships for a recording: samples, remixes, and mash-ups, taken from MusicBrainz relationship data. Each entry links out to MusicBrainz and to a WhoSampled search. Listening reads MusicBrainz only; it does not scrape WhoSampled.
 
 MusicBrainz requests are rate-limited to roughly one per second and cached on the host: searches for a day, recording metadata for 30 days.

@@ -1,6 +1,6 @@
 # Spotify adapter
 
-Spotify is an optional adapter. Listening Room works fully without it, from CSV, M3U, and XSPF sources. The adapter exists for one job: mirroring a Spotify account's saved music into the same local catalog, read-only.
+Spotify is an optional adapter. Listening works fully without it, from CSV, M3U, and XSPF sources. The adapter exists for one job: mirroring a Spotify account's saved music into the same local catalog, read-only.
 
 ## What it does
 

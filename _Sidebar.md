@@ -9,7 +9,7 @@
 - [Spotify adapter](Spotify-adapter)
 - [Deep Dive and Song DNA](Deep-Dive-and-Song-DNA)
 - [Sharing back to Soulseek](Sharing-back-to-Soulseek)
-- [Storage, settings, and moving](Storage-settings-and-moving)
+- [Storage, settings, and moving](Storage,-settings,-and-moving)
 - [What leaves this computer](What-leaves-this-computer)
 - [Troubleshooting](Troubleshooting)
 

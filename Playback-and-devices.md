@@ -45,4 +45,4 @@ If a device shows "Open this app using the paired link", open the exact link fro
 
 From the host, Settings, then Devices, then Send an announcement sends a short message (1 to 280 characters) to all paired browsers or to one connected device. The browser shows an in-app alert, and the envelope in the top bar opens the recent-messages inbox. The server keeps the latest 50 messages for up to 24 hours, in memory only; a restart clears them.
 
-Announcements appear while the Listening Room page is open. They do not use browser or OS notification permission. Sending to one device routes the message to that browser's inbox; it is not private messaging, so do not send secrets.
+Announcements appear while the Listening page is open. They do not use browser or OS notification permission. Sending to one device routes the message to that browser's inbox; it is not private messaging, so do not send secrets.

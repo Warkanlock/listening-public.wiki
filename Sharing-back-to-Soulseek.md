@@ -1,13 +1,13 @@
 # Sharing back to Soulseek
 
-Downloading and sharing are separate mechanisms. Sockseek 3.x does not upload files, so Listening Room shares through Nicotine+ instead.
+Downloading and sharing are separate mechanisms. Sockseek 3.x does not upload files, so Listening shares through Nicotine+ instead.
 
 ## Setup
 
 1. Install Nicotine+.
 2. Pick a folder to share.
 3. In Settings, then Sharing, enter a separate sharing account.
-4. Listening Room runs an isolated headless Nicotine+ profile for that folder only. Settings reports whether it is running.
+4. Listening runs an isolated headless Nicotine+ profile for that folder only. Settings reports whether it is running.
 
 ## Why a second account
 
