@@ -2,6 +2,8 @@
 
 Listening is a self-hosted music player. Import the recordings you own, connect your devices on a private network, and play your library at home or save music for offline listening.
 
+See the [Listening tour](https://listening-music.vercel.app/#music-sources) for music sources, or get the current installers from [the latest release](https://github.com/Warkanlock/listening-public/releases/latest).
+
 ## Install and use Listening
 
 - [Getting started](Getting-started) walks through installation, first playback, and pairing.
