@@ -1,16 +1,14 @@
 # What leaves this computer
 
-Which destinations your room contacts depends on the features and plugins you enable. Built-in features can contact the following destinations.
+Listening stores your library, accounts, and configuration on your server. External requests depend on the features you use.
 
-- MusicBrainz, for search, recording metadata, and Song DNA. Requests are rate-limited to roughly one per second, cached locally (searches for a day, recording metadata for 30 days), and sent with a `ListeningRoom/1.2` user agent.
-- ListenBrainz, for Deep Dive artist radio, once per weekly build.
-- LRCLIB, for song lyrics, when you open a song's information. The lookup sends the track name, artist, album, and duration; answers, including "no lyrics found", are cached locally for 30 days. No account or key.
-- Soulseek, through Sockseek, and through Nicotine+ if you enable sharing. This is the network you download from. Searches send song queries to peers. Enabling Nicotine+ makes your chosen share folder available to other Soulseek users.
-- Artwork image hosts, in the browser only, to display album covers whose URLs arrived with imported lists or the Spotify mirror.
-- The Spotify Web API, only after you connect the adapter in Settings, to read your saved tracks, playlists, and basic profile details.
+| Feature | Data or connection |
+| --- | --- |
+| Recording metadata and discovery | MusicBrainz and ListenBrainz receive recording or artist requests. LRCLIB receives track details for lyric lookups. |
+| Catalogs and artwork | External catalogs receive the search or browse requests you choose. Artwork can load from the URLs included in imported metadata. |
+| Spotify | After you connect an account, Listening makes authorized requests to sync and edit eligible lists. |
+| Radio | External stations and saved YouTube mixes connect to their providers. Library Radio streams from your room. |
+| Extensions | Search extensions receive recording details. Each extension may contact its configured sources. A sharing extension can serve files from the selected folder. |
+| Fediverse | When you choose to publish a playlist, the command sends the title, track count, and public page link to the Mastodon instance you configured. |
 
-## Download plugins
-
-When the host installs or updates a plugin, it retrieves the worker image from the registry named in the signed catalog. If the host is configured with a remote catalog, it also contacts the catalog publisher.
-
-When you choose **Find copy**, the search plugin receives the recording details. Sockseek sends the artist and title as a search query. The example catalog plugin reads the recording list from your configured catalog URL, matches the artist and title locally, and requests the selected audio file from that server. Other plugins can contact their own sources and use the credentials you configure for them. [Download plugins](Download-plugins)
+Keep pairing links, credentials, and private backup data off public sites. See [Operations](https://github.com/Warkanlock/listening-public/blob/main/docs/operations.md#what-leaves-this-computer) for the current provider list and [Download plugins](Download-plugins) for what the worker receives.

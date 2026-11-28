@@ -1,20 +1,25 @@
-**Using the room**
+**Start here**
 
+- [Wiki home](Home)
 - [Getting started](Getting-started)
+- [Troubleshooting](Troubleshooting)
+- [Documentation index](https://github.com/Warkanlock/listening-public/blob/main/docs/README.md)
+
+**Use Listening**
+
 - [Sources and imports](Sources-and-imports)
-- [Portable library format](Portable-library-format)
+- [Playback and devices](Playback-and-devices)
+- [Deep Dive and Song DNA](Deep-Dive-and-Song-DNA)
+- [Spotify adapter](Spotify-adapter)
 - [Downloads and verification](Downloads-and-verification)
 - [Download plugins](Download-plugins)
-- [Playback and devices](Playback-and-devices)
-- [Spotify adapter](Spotify-adapter)
-- [Deep Dive and Song DNA](Deep-Dive-and-Song-DNA)
-- [Sharing back to Soulseek](Sharing-back-to-Soulseek)
+- [Share through an extension](Sharing-back-to-Soulseek)
 - [Storage, settings, and moving](Storage,-settings,-and-moving)
-- [What leaves this computer](What-leaves-this-computer)
-- [Troubleshooting](Troubleshooting)
 
-**Understanding the system**
+**Understand the system**
 
-- [Why I built Listening](Why-I-built-Listening)
 - [How it works](How-it-works)
-- [Security model and production readiness](Security-model-and-production-readiness)
+- [Portable library format](Portable-library-format)
+- [Security and private installation](Security-model-and-production-readiness)
+- [What leaves this computer](What-leaves-this-computer)
+- [Why I built Listening](Why-I-built-Listening)

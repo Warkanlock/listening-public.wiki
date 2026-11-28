@@ -1,27 +1,13 @@
 # Getting started
 
-## What you need
+Set up a room, play one track, and connect a second device.
 
-- Python 3.10 or newer. Listening uses the standard library only; there is nothing to pip install.
-- `tmux`. The download, request, and sharing workers run in named tmux sessions that the app starts, stops, and inspects.
-- FFmpeg, for `ffprobe`. Every downloaded file is probed before it can be played.
-- The Sockseek executable, the Soulseek search and download CLI. It is a separate project and is not bundled.
-- A Soulseek account, which Sockseek uses for searching and downloading.
-- Nicotine+ only if you want to share a folder back to Soulseek. See [Sharing back to Soulseek](Sharing-back-to-Soulseek).
+1. Choose a host. Use [Docker or macOS installation](https://github.com/Warkanlock/listening-public#your-first-run). Use the files and commands in that guide so your Compose files, image, and installers match the current downloads.
+2. On the host, open Listening and complete owner setup. A default Docker install listens on localhost. Open [http://127.0.0.1:8765](http://127.0.0.1:8765) on the host and sign in.
+3. Import your folder with the [host setup](https://github.com/Warkanlock/listening-public/blob/main/docs/private-install.md#add-your-music-and-claim-the-room). For a disposable collection, follow the [illustrated setup](https://github.com/Warkanlock/listening-public/blob/main/docs/onboarding-walkthrough.md) to create a demo track.
+4. Open **Library → Owned music** and play a track.
+5. To connect a second device, set up a [private network address](https://github.com/Warkanlock/listening-public/blob/main/docs/private-install.md#choose-how-devices-reach-the-room). Copy a device invitation from **Settings → Devices** and open it on the second device.
 
-## Install and first run
+Use [the platform guides](https://github.com/Warkanlock/listening-public/blob/main/docs/README.md) for Android, macOS, iPhone, and iPad. On iPhone and iPad, you can open a room in Safari and add it to the Home Screen. Use trusted HTTPS to save a Camping mix for use offline.
 
-1. Install the requirements. On macOS with Homebrew: `brew install tmux ffmpeg`.
-2. Download the Sockseek executable for your OS from its releases page, make it executable, and note its absolute path.
-3. Start the server from the repository folder:
-
-   `python3 server.py`, or `./run.sh`, or double-click `start.command` on macOS.
-
-   The server accepts `--port` (default 8765) and `--host` (default 0.0.0.0, so paired devices on your network can reach it).
-4. Open http://127.0.0.1:8765 in a browser on the server computer. The Get started tab points to Sources, Downloads, and Devices. The app creates its default storage folders when you save setup.
-5. In Sources, pick a found folder, enter another folder to watch, or import list files directly. Then see [Sources and imports](Sources-and-imports).
-6. In Downloads, enter your Soulseek account, and choose Start bulk search when you are ready to look for copies. Then see [Downloads and verification](Downloads-and-verification).
-
-## Installing it as an app
-
-Listening is a PWA. On the server computer, open the localhost page in Chrome or Edge and choose Install app from the browser menu. The app shell installs and is cached by a service worker. Audio and library requests still need the local server running. Installing on other devices generally requires an HTTPS origin; an ordinary LAN http link still works in a browser tab.
+Search and download extensions are optional. Set them up after you can play a track from your own library. [Download plugins](Download-plugins)

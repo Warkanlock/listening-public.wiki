@@ -1,18 +1,15 @@
-# Sharing back to Soulseek
+# Share through an extension
 
-Downloading and sharing are separate mechanisms. Sockseek 3.x does not upload files, so Listening shares through Nicotine+ instead.
+Folder sharing is an optional extension capability. The host manager gives the extension read access to a folder you select. The extension handles its own network connection, account, and sharing behavior.
 
 ## Setup
 
-1. Install Nicotine+.
-2. Pick a folder to share.
-3. In Settings, then Sharing, enter a separate sharing account.
-4. Listening runs an isolated headless Nicotine+ profile for that folder only. Settings reports whether it is running.
+1. Set a dedicated sharing root on the Linux Docker host. Follow [Share a folder through a plugin](https://github.com/Warkanlock/listening-public/blob/main/docs/download-engines.md#share-a-folder-through-a-plugin).
+2. Open **Settings → Extensions**, then configure a plugin that supports sharing. Select a folder under the sharing root.
+3. Select **Start sharing**. Use **Stop sharing** before changing the folder. Restart sharing after changing its settings.
 
-## Why a second account
+Share files you have permission to distribute. Store private files outside the sharing root.
 
-Soulseek allows one connection per login. The searching account belongs to Sockseek; if Nicotine+ used the same login, the two clients would fight over it and disconnect each other. The sharing profile is isolated and uses its own account, so searching and sharing never collide.
+## Sockseek
 
-The shared folder is the only thing the profile offers. Nothing else in your library is visible to the network unless it sits in that folder.
-
-Only share files you have the right to distribute.
+Sockseek's sharing worker uses Nicotine+ inside the extension. Use a separate account for sharing. Reusing the download account can cause the services to disconnect each other. [Sockseek setup and account migration](https://github.com/Warkanlock/listening-plugins-public#share-files-with-sockseek)

@@ -1,17 +1,10 @@
 # Troubleshooting
 
-**Settings says a dependency is missing.** The Downloads tab shows a live checklist for tmux, ffprobe, Sockseek, and Nicotine+. Downloads report ready only when credentials exist, the Sockseek binary is present and executable, and both tmux and ffprobe are found.
-
-**Nothing is downloading.** Open Settings, then Downloads. It shows whether the bulk and request processes are running, and their latest output. Bulk also pauses itself when free space approaches the 20 GiB reserve, and the activity bar says so when it does.
-
-**A song will not play.** Only verified files can play. Look the track up in `state/coverage.csv` for the exact rejection reason; bitrate, duration, and title mismatch are the usual ones. Or use Retry search on the failed request, which broadens the search instead of repeating it.
-
-**A familiar song is missing.** Search the library and use Find copy on its row, or Find copies shown to retry up to 50 visible missing songs. Transfers that exhaust Sockseek's memory, file handles, or connections show as retryable errors rather than "not found".
-
-**An artist or album profile says MusicBrainz is temporarily unavailable.** Select **Retry MusicBrainz** in the open profile. See [Retry MusicBrainz](Playback-and-devices#retry-musicbrainz).
-
-**A paired device gets "Open this app using the paired link".** Open the exact link from Settings once, on that device and in that browser, so it can set its pairing cookie.
-
-**Downloads seem stuck after a crash.** Restart the server. On startup and in its watchdog loop it re-syncs changed lists, returns interrupted requests to the queue, and resumes bulk from the saved cursor instead of starting over.
-
-**Two Soulseek clients fight over one login.** Expected behavior: one login allows one connection. Keep the searching account and the sharing account different, as described in [Sharing back to Soulseek](Sharing-back-to-Soulseek).
+| Symptom | Where to check |
+| --- | --- |
+| The browser cannot reach the room | Start with the localhost URL on the server. On another device, check the room's private address and network. [Private installation](https://github.com/Warkanlock/listening-public/blob/main/docs/private-install.md#choose-how-devices-reach-the-room) |
+| Pairing expired | Open a fresh invitation from **Settings → Devices** in the browser or app you want to pair. Treat the invitation as private. |
+| Nothing is downloading | Check the selected search and download sources under **Extensions**. In **Jobs**, check whether the request is waiting, paused, or retrying. [Find copy states](https://github.com/Warkanlock/listening-public/blob/main/docs/request-states.md) |
+| A copy will not play | Check its verification result in **Requests**. Rejected files do not become playable. [Downloads and verification](Downloads-and-verification) |
+| The room has a storage or setup problem | Run `listening doctor` on the host. To check the SQLite collection, add `--check-database`. [Operations](https://github.com/Warkanlock/listening-public/blob/main/docs/operations.md#troubleshooting) |
+| No Android update appears | Check the signed APK and release notes. A 2.x preview needs a direct APK install to move to 1.0.0 once it is published. [Android releases](https://github.com/Warkanlock/listening-public/blob/main/docs/client-releases.md#verify-an-android-update) |
